@@ -1,0 +1,80 @@
+{
+  "expo": {
+    "name": "VeganFinds",
+    "slug": "veganvibe",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/logo.png",
+    "scheme": "veganvibe",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "icon": "./assets/images/logo.png",
+      "bundleIdentifier": "com.dverse.veganfinds",
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true
+        }
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#fbf9f8",
+        "foregroundImage": "./assets/images/logo.png",
+        "monochromeImage": "./assets/images/logo.png"
+      },
+      "usesClearTextTraffic": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.dverse.veganfinds",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyCsMr3KOM5h09J9yay0K5MfuMoI4-BqQtc"
+        }
+      }
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/logo.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash.png",
+          "imageWidth": 400,
+          "backgroundColor": "#fbf9f8",
+          "ios": {
+            "image": "./assets/images/splash.png",
+            "imageWidth": 400
+          },
+          "android": {
+            "image": "./assets/images/splash.png",
+            "imageWidth": 400
+          }
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow VeganFinds to use your location to find nearby vegan restaurants."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow VeganFinds to use your camera to scan restaurant menus."
+        }
+      ],
+      [
+        "react-native-maps",
+        {
+          "androidGoogleMapsApiKey": "AIzaSyCsMr3KOM5h09J9yay0K5MfuMoI4-BqQtc"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
